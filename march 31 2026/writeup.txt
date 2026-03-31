@@ -1,0 +1,39 @@
+honestly this program was a bit hard to crack for me, the program useses alot of double jumps to mask what the program is doing, i solved this program by dynamically analyzing the program, the program has a string with 1234567890abcdefg and im assuming its making the password string by using string list = "1234567890abcdefg";
+string password = list.at(x);
+let the program run and pause when the program is idle and waiting for input, pause it and enter a string, follow the program by using step over instead of step into to pin point where the program is getting the password string
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+password is secret123 
